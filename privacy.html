@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Ithiri</title>
+<meta name="description" content="How Ithiri handles your money data: on your iPhone, with no ads, trackers or analytics.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <div class="mark" aria-hidden="true"><span></span></div>
+  <a href="index.html">Ithiri</a>
+  <nav><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+</header>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Effective 12 December 2026</p>
+<p class="lead">Ithiri is a money tracker. Your records stay on your iPhone. There are no ads, no trackers, no analytics and no third-party code in the app. This page explains exactly what leaves your iPhone and why.</p>
+
+<div class="card">
+<p><strong>In short</strong></p>
+<ul>
+  <li>Your income, spending, budgets, bills, savings and loans are stored only on your iPhone (and your Apple Watch, if you use it).</li>
+  <li>Nothing goes online unless you use foreign currency (to look up exchange rates) or sign in to share bills and goals with other people.</li>
+  <li>What you share is encrypted on your iPhone before upload. The server only holds sealed data it cannot read.</li>
+  <li>We never sell, rent or share your data, and we never use it for advertising.</li>
+</ul>
+</div>
+
+<h2>Who we are</h2>
+<p>Ithiri is made by Wasath Theekshana, an independent developer in Sri Lanka ("we", "us"). For any privacy question, write to <a href="mailto:wasath.vt@gmail.com">wasath.vt@gmail.com</a>.</p>
+
+<h2>Data that stays on your iPhone</h2>
+<p>Everything you enter in Ithiri is stored in the app's database on your iPhone, protected by iOS data protection. This includes:</p>
+<ul>
+  <li>Income, expenses, categories, notes and dates.</li>
+  <li>Budgets, bills, subscriptions, savings goals and loans.</li>
+  <li>Cards and accounts you add (names and the last digits you choose to enter, never full card numbers or PINs).</li>
+  <li>Shared bills and goals, as you see them on your iPhone.</li>
+  <li>Your settings.</li>
+</ul>
+<p>We have no copy of this data and no way to see it.</p>
+<p><strong>Widgets and Apple Watch.</strong> To show figures on widgets and your Apple Watch, the app writes a small summary (for example what's left this month and upcoming bills) to a protected area on your iPhone shared only with Ithiri's own widgets, and sends it directly to your paired Apple Watch. You can hide amounts on widgets in Settings.</p>
+<p><strong>iCloud.</strong> iCloud sync is currently off. If it is turned on in a future version, your data would be stored in your own private iCloud database, which Apple protects and we cannot read.</p>
+
+<h2>Bank SMS</h2>
+<p>iOS does not let apps read your messages. If you choose to set up the optional Shortcuts automation, iOS passes the text of a bank alert to Ithiri. Ithiri reads the amount, currency, merchant and whether money came in or went out, and adds a record for you to review.</p>
+<ul>
+  <li>This happens entirely on your iPhone. When Ithiri's own rules can't read an alert, it may use Apple's on-device language model, which also runs on your iPhone and does not send the text anywhere.</li>
+  <li>Ithiri keeps a one-way fingerprint of each message, so the same alert is never added twice. It does not keep the message itself.</li>
+  <li>You can switch the automation off at any time in the Shortcuts app.</li>
+</ul>
+
+<h2>Face ID and App Lock</h2>
+<p>App Lock uses Face ID or your passcode through iOS. Ithiri never sees your face data or passcode; iOS only tells it whether you were recognised.</p>
+
+<h2>What goes online, and why</h2>
+<table>
+<thead><tr><th>When</th><th>What is sent</th><th>To whom</th></tr></thead>
+<tbody>
+<tr><td>You use an amount in another currency</td><td>The currency codes and date needed for a rate (for example USD to LKR). No amounts and nothing about you.</td><td>Free exchange rate services: ExchangeRate-API (open.er-api.com) and the open-source currency-api, served through jsDelivr and Cloudflare Pages.</td></tr>
+<tr><td>You sign in to share bills or goals</td><td>Your Google sign-in (see below).</td><td>Google Firebase Authentication.</td></tr>
+<tr><td>You share a bill group or goal</td><td>Encrypted records, plus the details listed below.</td><td>Google Cloud Firestore.</td></tr>
+<tr><td>A shared group shows profile pictures</td><td>A request for the picture.</td><td>Google's image servers.</td></tr>
+</tbody>
+</table>
+<p>Like any internet request, these services can see your IP address. Ithiri does not send cookies or advertising identifiers with them.</p>
+
+<h2>Sharing bills and goals</h2>
+<p>Sharing is optional. Without it, nothing about you goes online.</p>
+<h3>Your account</h3>
+<p>To share, you sign in with Google (and, in a future version, with Apple). Google Firebase Authentication then keeps:</p>
+<ul>
+  <li>your name, email address and profile picture link, as given by Google,</li>
+  <li>an account ID, and</li>
+  <li>sign-in times.</li>
+</ul>
+<p>Your sign-in is kept in your iPhone's Keychain. Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>, and it may be stored on servers outside Sri Lanka.</p>
+<h3>What you share</h3>
+<p>Bills, people, payments and goal contributions are encrypted on your iPhone with a key that only members of that group have (AES-GCM, with keys exchanged using Curve25519). Google stores them but cannot read them. To make sharing work, Google can see:</p>
+<ul>
+  <li>the account IDs of each group's members, and who created the group,</li>
+  <li>whether it is a bill group or a goal,</li>
+  <li>when the group and each record were created or changed, and how many records there are.</li>
+</ul>
+<p>People you invite see what you put in the shared group, including your name and profile picture. Invite links carry the secret needed to join; share them only with people you mean to invite.</p>
+
+<h2>Exports</h2>
+<p>When you export your data to a spreadsheet or share a bill report, the file is created on your iPhone and goes only where you send it.</p>
+
+<h2>How long we keep data</h2>
+<ul>
+  <li>Data on your iPhone stays until you delete it or delete the app.</li>
+  <li>Shared data stays on the server while you are in that group. When you leave or delete your account, it is handled as described below.</li>
+  <li>Exchange rate services keep only what their own policies describe; Ithiri sends them nothing personal.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<ul>
+  <li><strong>On your iPhone:</strong> delete records in the app, or delete the app to remove everything stored by it. Before deleting the app, sign out in Settings if you want your sign-in removed from the Keychain too.</li>
+  <li><strong>Your account:</strong> go to Settings › Account › Delete account. This removes your sign-in from Firebase, takes you out of every shared group and goal, and erases groups where you were the only member. In groups others are still in, the bills you added stay with them, still encrypted, so their balances still add up.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>You can see, correct, export and delete your data at any time inside the app. If you are in Sri Lanka, the Personal Data Protection Act, No. 9 of 2022, and elsewhere laws such as the GDPR, may give you further rights, such as asking what we hold about you. Because your records live on your iPhone, the only personal data we could hold is the account information above. Write to us and we will help.</p>
+
+<h2>Children</h2>
+<p>Ithiri is not directed at children under 13, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and its date. Significant changes will also be noted in the app's update notes.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:wasath.vt@gmail.com">wasath.vt@gmail.com</a></p>
+
+<footer>© 2026 Ithiri · <a href="support.html">Support</a></footer>
+</main>
+</body>
+</html>
