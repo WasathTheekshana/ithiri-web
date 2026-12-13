@@ -1142,12 +1142,3 @@ video {
     scroll-behavior: auto !important;
   }
 }
-
-/* Join: the page an emailed invite opens. */
-.join .join-actions {
-  margin: 28px 0 36px;
-}
-.join .join-actions .btn {
-  color: var(--canvas);
-  text-decoration: none;
-}
