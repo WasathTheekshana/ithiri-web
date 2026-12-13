@@ -8,7 +8,6 @@ import { db, HttpError } from "./firebase";
 export const SITE = "https://ithiri.wasath.site";
 const FROM = process.env.MAIL_FROM ?? "Ithiri <notifications@ithiri.wasath.site>";
 // Already public in the privacy policy. Replies to any Ithiri email go here.
-const SUPPORT = "wasath.vt@gmail.com";
 
 let client: Resend | undefined;
 function resend(): Resend {
@@ -77,7 +76,6 @@ async function send(message: Message, idempotencyKey: string): Promise<void> {
   const { error } = await resend().emails.send(
     {
       from: FROM,
-      replyTo: SUPPORT,
       to: message.to,
       subject: message.subject,
       html: html(message, unsubscribe),
@@ -109,12 +107,12 @@ function html(m: Message, unsubscribe: string): string {
 ${paragraphs}${button}
 <p style="margin:0;font-size:13px;line-height:1.5;color:#8a8b8d">${escape(m.note)}</p>
 </td></tr></table>
-<p style="max-width:520px;margin:16px auto 0;font-size:12px;line-height:1.5;color:#8a8b8d">Ithiri, a money tracker made in Sri Lanka. Questions? <a href="mailto:${SUPPORT}" style="color:#8a8b8d">${SUPPORT}</a><br><a href="${escape(unsubscribe)}" style="color:#8a8b8d">Don't email me again</a></p>
+<p style="max-width:520px;margin:16px auto 0;font-size:12px;line-height:1.5;color:#8a8b8d">Ithiri, a money tracker made in Sri Lanka. This address only sends email, so replies aren't read.<br><a href="${escape(unsubscribe)}" style="color:#8a8b8d">Don't email me again</a></p>
 </td></tr></table></body></html>`;
 }
 
 function text(m: Message, unsubscribe: string): string {
-  return [m.heading, "", ...m.paragraphs.flatMap((p) => [p, ""]), m.button ? `${m.button.label}: ${m.button.url}\n` : "", m.note, "", `Don't email me again: ${unsubscribe}`].join("\n");
+  return [m.heading, "", ...m.paragraphs.flatMap((p) => [p, ""]), m.button ? `${m.button.label}: ${m.button.url}\n` : "", m.note, "", "This address only sends email, so replies aren't read.", `Don't email me again: ${unsubscribe}`].join("\n");
 }
 
 export async function sendInvite(p: { to: string; fromName: string; kind: "group" | "goal"; name: string; joinURL: string; key: string }) {
@@ -145,7 +143,6 @@ export async function sendWelcome(p: { to: string; name: string; key: string }) 
       paragraphs: [
         "You're signed in, so you can now save for goals and split bills with other people's iPhones.",
         "What you share is sealed on your iPhone before it leaves, so only the people in a group can read it. Everything else in Ithiri stays on your iPhone.",
-        "If something doesn't work or you have an idea, just reply to this email. I read every message.",
       ],
       note: "You got this once, because you signed in to Ithiri for the first time.",
     },
