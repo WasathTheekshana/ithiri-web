@@ -1,12 +1,12 @@
 # Privacy Policy
 
-Effective 13 December 2026
+Effective 14 December 2026
 
 Ithiri is made by one person, Wasath Theekshana, in Sri Lanka. This policy explains, in plain words, what happens to your information when you use Ithiri on iPhone, Apple Watch and in its widgets.
 
 ## The short version
 
-- Your money records stay on your iPhone. There is no Ithiri server that holds them.
+- Your money records stay on your iPhone, and in your own private iCloud only if you turn on iCloud sync. There is no Ithiri server that holds them.
 - No ads, no trackers, no analytics, no crash reporting of its own and no third-party code inside the app.
 - You don't need an account. Signing in is only for sharing with other people, and it's optional.
 - Nothing about you is sold or shared for marketing. Ever.
@@ -18,6 +18,8 @@ Everything you add to Ithiri: income, expenses, transfers, categories, budgets, 
 It's kept in Ithiri's own storage on the device, which iOS encrypts while your iPhone is locked. App Lock can also ask for Face ID, Touch ID or your passcode each time Ithiri opens, and balances are hidden in the app switcher and while the screen is recorded or shared.
 
 If you back up your iPhone to iCloud or a computer, iOS includes Ithiri's data in that backup, under your own Apple account.
+
+**iCloud sync.** It's off unless you turn it on in Settings. When it's on, Ithiri keeps a copy of your records in your private iCloud database, under your own Apple account, so they're on your other iPhones and come back on a new one. Apple stores and encrypts it, and with Advanced Data Protection on, only your devices hold the keys. I can't see it. Turning it off stops syncing and keeps what's on your iPhone. Erase everything deletes the iCloud copy too.
 
 ## Bank SMS
 
@@ -58,13 +60,13 @@ The watch app and widgets show your figures by passing them between your own dev
 - Sell, rent or trade your information.
 - Show ads or let anyone track you across apps and websites.
 - Collect analytics, usage statistics or crash logs myself. Apple's diagnostics are described above.
-- Look at your records. I can't: they're on your iPhone, and shared ones are sealed.
+- Look at your records. I can't: they're on your iPhone or in your own iCloud, and shared ones are sealed.
 
 ## Your choices
 
 - Export everything as a spreadsheet from Settings, Import & export.
 - Delete your sharing account from Settings, Account. This removes your account and your keys, and takes you out of shared groups, and deletes invites you sent or received. If you signed in with Apple, Ithiri also asks Apple to remove its sign-in for your Apple Account.
-- Erase everything from Settings. This deletes all of Ithiri's data on your iPhone and what it shows on your Apple Watch and widgets, and its Keychain items, including shared-group keys kept in iCloud Keychain. If you're signed in, it deletes your sharing account first, as above. Ithiri then opens like the first time.
+- Erase everything from Settings. This deletes all of Ithiri's data on your iPhone, its copy in your iCloud if you used iCloud sync, what it shows on your Apple Watch and widgets, and its Keychain items, including shared-group keys kept in iCloud Keychain. If you're signed in, it deletes your sharing account first, as above. Ithiri then opens like the first time.
 - Delete Ithiri from your iPhone to erase all its data from the device.
 - Backups you made earlier follow your backup settings, and keep a copy until they're replaced.
 
