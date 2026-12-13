@@ -62,7 +62,9 @@ The watch app and widgets show your figures by passing them between your own dev
 
 - Export everything as a spreadsheet from Settings, Import & export.
 - Delete your sharing account from Settings, Account. This removes your account and your keys, and takes you out of shared groups. If you signed in with Apple, Ithiri also asks Apple to remove its sign-in for your Apple Account.
-- Delete Ithiri from your iPhone to erase all its data from the device. Backups you made earlier follow your backup settings.
+- Erase everything from Settings. This deletes all of Ithiri's data on your iPhone and what it shows on your Apple Watch and widgets, and its Keychain items, including shared-group keys kept in iCloud Keychain. If you're signed in, it deletes your sharing account first, as above. Ithiri then opens like the first time.
+- Delete Ithiri from your iPhone to erase all its data from the device.
+- Backups you made earlier follow your backup settings, and keep a copy until they're replaced.
 
 ## Children
 
