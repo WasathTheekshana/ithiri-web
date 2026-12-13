@@ -7,7 +7,6 @@ import { db, HttpError } from "./firebase";
 
 export const SITE = "https://ithiri.wasath.site";
 const FROM = process.env.MAIL_FROM ?? "Ithiri <notifications@ithiri.wasath.site>";
-// Already public in the privacy policy. Replies to any Ithiri email go here.
 
 let client: Resend | undefined;
 function resend(): Resend {
