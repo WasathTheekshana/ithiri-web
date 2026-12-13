@@ -23,6 +23,9 @@ export default function Nav() {
           Ithiri
         </Link>
         <nav className="nav-links" aria-label="Main">
+          <Link className="hide-sm" href="/#together">
+            Save together
+          </Link>
           <Link className="hide-sm" href="/#how">
             How it works
           </Link>

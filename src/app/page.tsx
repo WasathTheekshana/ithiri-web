@@ -1,12 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import Autopilot from "@/components/Autopilot";
+import Features from "@/components/Features";
 import Footer, { supportEmail } from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Moods from "@/components/Moods";
 import Nav from "@/components/Nav";
 import Reveal from "@/components/Reveal";
 import Story from "@/components/Story";
+import Together from "@/components/Together";
 
 export default function Home() {
   return (
@@ -14,6 +16,14 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
+
+        <section className="section" id="features" aria-labelledby="features-title">
+          <Features />
+        </section>
+
+        <section className="chapter" id="together" aria-labelledby="together-title">
+          <Together />
+        </section>
 
         <section className="section" id="how" aria-labelledby="how-title">
           <Reveal className="page section-head">
