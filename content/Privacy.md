@@ -36,6 +36,13 @@ On iPhones with Apple Intelligence, alerts in an unfamiliar format may be read b
 
 Shared groups and goals are stored in Google Cloud Firestore. Before anything is uploaded, it is sealed on your iPhone with a key only the group's members hold, so the server can't read amounts, names or notes. The server can see which accounts belong to a group, whether it's a group or a goal, and when it changed. The people in a group or goal see your name and, if you signed in with Google, your profile picture.
 
+**Emails from Ithiri.** Ithiri's emails are sent from ithiri.wasath.site through Resend, an email delivery service. Ithiri sends two kinds, and nothing for marketing:
+
+- A welcome email, once, the first time you sign in. It goes to the email address your sign-in shared.
+- An invitation, when someone in a shared group or goal types your email address to invite you. To send it, Ithiri's server receives your address, the inviter's name, whether it's a group or a goal, its name, and the link to join. These are kept in Firestore for up to 14 days, so the invitation can also show up in Ithiri if you sign in with that address, and are deleted sooner when you join or tap Not now. The link only lets you ask to join: someone in the group still has to let you in. Inviting by email is optional; you can share a link yourself and nothing goes through Ithiri's server.
+
+Every email has a link to stop Ithiri emails to that address. Ithiri then keeps a one-way fingerprint (a hash) of the address so it knows not to email it again. To limit misuse, the server also counts how many invitations each account sends a day.
+
 **Email.** If you write to support, I receive your email address and whatever you choose to send. The message Ithiri starts for you includes the app's version and build and your iOS version, so I know which build you're on. You can delete them before sending.
 
 ## Crash reports and beta testing
@@ -61,7 +68,7 @@ The watch app and widgets show your figures by passing them between your own dev
 ## Your choices
 
 - Export everything as a spreadsheet from Settings, Import & export.
-- Delete your sharing account from Settings, Account. This removes your account and your keys, and takes you out of shared groups. If you signed in with Apple, Ithiri also asks Apple to remove its sign-in for your Apple Account.
+- Delete your sharing account from Settings, Account. This removes your account and your keys, takes you out of shared groups, and deletes email invitations you sent or received. If you signed in with Apple, Ithiri also asks Apple to remove its sign-in for your Apple Account.
 - Erase everything from Settings. This deletes all of Ithiri's data on your iPhone and what it shows on your Apple Watch and widgets, and its Keychain items, including shared-group keys kept in iCloud Keychain. If you're signed in, it deletes your sharing account first, as above. Ithiri then opens like the first time.
 - Delete Ithiri from your iPhone to erase all its data from the device.
 - Backups you made earlier follow your backup settings, and keep a copy until they're replaced.
