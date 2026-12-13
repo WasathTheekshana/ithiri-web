@@ -36,6 +36,8 @@ On iPhones with Apple Intelligence, alerts in an unfamiliar format may be read b
 
 Shared groups and goals are stored in Google Cloud Firestore. Before anything is uploaded, it is sealed on your iPhone with a key only the group's members hold, so the server can't read amounts, names or notes. The server can see which accounts belong to a group, whether it's a group or a goal, and when it changed. The people in a group or goal see your name and, if you signed in with Google, your profile picture.
 
+You can invite someone by typing the email address they use in Ithiri. No email is sent. Firestore keeps their address, your name, whether it's a group or a goal, and the link to join, so the invite can show up in their Ithiri when they sign in with that address. The group's name and everything in it stay sealed. The invite is deleted when they join or tap Not now, and expires after 14 days. The link only lets them ask to join: someone in the group still has to let them in.
+
 **Email.** If you write to support, I receive your email address and whatever you choose to send. The message Ithiri starts for you includes the app's version and build and your iOS version, so I know which build you're on. You can delete them before sending.
 
 ## Crash reports and beta testing
@@ -61,7 +63,7 @@ The watch app and widgets show your figures by passing them between your own dev
 ## Your choices
 
 - Export everything as a spreadsheet from Settings, Import & export.
-- Delete your sharing account from Settings, Account. This removes your account and your keys, and takes you out of shared groups. If you signed in with Apple, Ithiri also asks Apple to remove its sign-in for your Apple Account.
+- Delete your sharing account from Settings, Account. This removes your account and your keys, and takes you out of shared groups, and deletes invites you sent or received. If you signed in with Apple, Ithiri also asks Apple to remove its sign-in for your Apple Account.
 - Erase everything from Settings. This deletes all of Ithiri's data on your iPhone and what it shows on your Apple Watch and widgets, and its Keychain items, including shared-group keys kept in iCloud Keychain. If you're signed in, it deletes your sharing account first, as above. Ithiri then opens like the first time.
 - Delete Ithiri from your iPhone to erase all its data from the device.
 - Backups you made earlier follow your backup settings, and keep a copy until they're replaced.
