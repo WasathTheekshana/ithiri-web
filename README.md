@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ithiri-web
 
-## Getting Started
+The website for Ithiri, at ithiri.wasath.site: the product page, the Privacy Policy and the Terms of Use.
 
-First, run the development server:
+## Run it
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```sh
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # what Vercel runs
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What's where
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `src/app/page.tsx`: the product page.
+- `src/components/`: hero, the pinned phone story, Ithiri's moods, the bank SMS demo.
+- `src/app/globals.css`: every style, using the app's own Midnight colours from `Theme.swift`, in light and dark.
+- `content/Privacy.md`, `content/Terms.md`: copies of the files the app bundles in `Ithiri/Resources/Legal`. When a policy changes, change it in the app and copy it here, so both always say the same thing.
+- `public/screens/`: real screenshots from the app's demo account, light and dark.
+- `public/meadow/`: Ithiri's five moods, cut from the app's Blender clips and coloured the way the app colours her.
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push this folder to its own GitHub repository.
+2. In Vercel, Add New Project and import it. The defaults are right for Next.js.
+3. In the project's Settings, Domains, add `ithiri.wasath.site`.
+4. At the DNS provider for wasath.site, add the record Vercel shows: a CNAME for `ithiri` pointing to `cname.vercel-dns.com`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The site sends strict security headers (see `next.config.ts`) and loads nothing from other hosts.
