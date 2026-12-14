@@ -1,6 +1,6 @@
 # Terms of Use
 
-Effective 13 December 2026
+Effective 14 December 2026
 
 These terms are between you and Wasath Theekshana, who makes Ithiri. By using Ithiri you agree to them, along with Apple's standard licence for apps from the App Store.
 
@@ -19,6 +19,15 @@ Always check important figures against your bank.
 ## Your data
 
 Your records live on your iPhone, and you're responsible for keeping backups. If you delete the app or lose your iPhone without a backup, the data can't be recovered: there is no copy on any Ithiri server.
+
+## Ithiri Full Access
+
+- Adding and changing records needs Ithiri Full Access, bought in the app through the App Store: monthly, yearly, or Lifetime with a single payment. Each price is shown in the app before you buy.
+- Monthly and yearly plans renew automatically. Apple charges your Apple Account at the start of each new period, unless renewal is turned off at least 24 hours before the current period ends. You can manage or cancel a plan in your iPhone's Settings, under your name and then Subscriptions.
+- A free trial, when offered, lasts 7 days and can be used once per Apple Account. If you don't cancel at least 24 hours before it ends, the plan you chose starts and is charged.
+- Lifetime is paid once and doesn't renew.
+- Without Full Access, Ithiri is read-only: everything you've saved can still be seen and exported.
+- Payments and refunds are handled by Apple under its own terms. You can ask Apple for a refund at reportaproblem.apple.com.
 
 ## Sharing with others
 

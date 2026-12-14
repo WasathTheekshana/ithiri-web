@@ -61,6 +61,10 @@ Ithiri's reminders, recaps and alerts are worked out on your iPhone from your ow
 
 They can show on the Lock Screen, so they name a bill, budget or goal but not an amount. You can turn amounts on in Settings, Notifications, which asks for Face ID, Touch ID or your passcode first. You can turn each kind off there, or all of them in iOS Settings.
 
+## Purchases
+
+Ithiri Full Access is bought through the App Store. Apple handles the payment and your card details, and I never see them. Ithiri asks the App Store on your iPhone whether you have a plan, and the answer stays on your iPhone. I only get Apple's usual sales reports, which don't name you.
+
 ## What I never do
 
 - Sell, rent or trade your information.
