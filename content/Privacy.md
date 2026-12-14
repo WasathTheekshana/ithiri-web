@@ -55,6 +55,12 @@ These never include your money records.
 
 The watch app and widgets show your figures by passing them between your own devices, directly or through storage on the iPhone that only Ithiri can open. They don't go through any server.
 
+## Notifications
+
+Ithiri's reminders, recaps and alerts are worked out on your iPhone from your own records and scheduled with iOS. Nothing is sent to a server to make them, and there are no marketing notifications.
+
+They can show on the Lock Screen, so they name a bill, budget or goal but not an amount. You can turn amounts on in Settings, Notifications, which asks for Face ID, Touch ID or your passcode first. You can turn each kind off there, or all of them in iOS Settings.
+
 ## What I never do
 
 - Sell, rent or trade your information.
