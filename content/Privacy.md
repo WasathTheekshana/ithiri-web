@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective 14 December 2026
+Effective 24 December 2026
 
 Ithiri is made by one person, Wasath Theekshana, in Sri Lanka. This policy explains, in plain words, what happens to your information when you use Ithiri on iPhone, Apple Watch and in its widgets.
 
@@ -23,13 +23,15 @@ If you back up your iPhone to iCloud or a computer, iOS includes Ithiri's data i
 
 ## Bank SMS
 
-Apple doesn't let apps read your messages. If you choose to set it up, an automation in Apple's Shortcuts app passes bank alerts to Ithiri. Ithiri reads each alert on your iPhone and keeps only what it needs: the amount, currency, date, merchant and card. The text of the message is not saved; a one-way fingerprint is kept so the same alert isn't added twice.
+Apple doesn't let apps read your messages. If you choose to set it up, an automation in Apple's Shortcuts app passes bank alerts and texts from companies you pay bills to, like your electricity or phone company, to Ithiri. Ithiri reads each one on your iPhone and keeps only what it needs: the amount, currency, date, merchant and card. If your bank writes your available balance, the latest one is kept with the last digits of the account, to show on the card. If your bank leaves it out, you can type it yourself, and Ithiri adds or takes off later alerts. If you track cash in hand, the amount you count is kept too. These balances stay on your iPhone, and are part of your private iCloud copy only if you turn on iCloud sync. The text of the message is not saved; a one-way fingerprint is kept so the same message isn't added twice.
 
 On iPhones with Apple Intelligence, alerts in an unfamiliar format may be read by Apple's on-device model. That happens on your iPhone and the message isn't sent anywhere.
 
 ## What goes online, and why
 
 **Exchange rates.** To convert amounts in other currencies, Ithiri downloads public exchange rate tables from open.er-api.com and from the free currency-api files served by jsDelivr and Cloudflare Pages. The request names only the currency, such as USD. Like any web request, these services can see your device's IP address. Nothing about you or your spending is sent.
+
+**App updates.** About once a day, when you open Ithiri, it asks Apple's App Store which version of Ithiri is the newest, so it can tell you about an update. The request names only the app. Like any web request, Apple can see your device's IP address. Nothing about you or your spending is sent.
 
 **Sharing (optional).** To split bills or save toward a goal with other people, you sign in with Google or Apple. You can skip this during setup and do it later, or never. Sign-in runs through Google's Firebase Authentication, which receives what you approve on the sign-in screen:
 
@@ -60,6 +62,10 @@ The watch app and widgets show your figures by passing them between your own dev
 Ithiri's reminders, recaps and alerts are worked out on your iPhone from your own records and scheduled with iOS. Nothing is sent to a server to make them, and there are no marketing notifications.
 
 They can show on the Lock Screen, so they name a bill, budget or goal but not an amount. You can turn amounts on in Settings, Notifications, which asks for Face ID, Touch ID or your passcode first. You can turn each kind off there, or all of them in iOS Settings.
+
+## If your records can't be opened
+
+If a version of Ithiri ever can't open your records, it makes a copy of them on your iPhone and leaves the originals alone. The copy is sent nowhere unless you share it yourself, and it's removed 30 days later, once your records open normally, or when you erase everything.
 
 ## Purchases
 
